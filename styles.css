@@ -258,68 +258,60 @@ body {
   gap: 8px 18px;
 }
 
-.promo-banner {
+.promo-strip {
   margin-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.promo-card {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px 18px;
-  padding: 16px 22px;
-  border-radius: 18px;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
   background: var(--surface);
-  border: 2.5px solid var(--border);
-  box-shadow: 0 4px 0 #e6dcc8, 0 10px 22px rgba(30, 41, 59, 0.06);
+  border: 2px solid var(--border);
+  box-shadow: 0 4px 0 #e6dcc8, 0 8px 18px rgba(30, 41, 59, 0.06);
   text-decoration: none;
   color: var(--ink);
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
-.promo-banner:hover,
-.promo-banner:focus-visible {
+.promo-card:hover,
+.promo-card:focus-visible {
   transform: translateY(-2px);
-  box-shadow: 0 6px 0 #dfd2b8, 0 14px 26px rgba(30, 41, 59, 0.1);
+  box-shadow: 0 6px 0 #dfd2b8, 0 12px 24px rgba(30, 41, 59, 0.1);
   border-color: #cbd5e1;
   outline: none;
 }
 
-.promo-tag {
-  display: inline-flex;
-  align-items: center;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: #1e293b;
-  color: #f8fafc;
-  font-size: 0.85rem;
+.promo-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  flex: none;
+  display: block;
+}
+
+.promo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.3;
+}
+
+.promo-text strong {
+  font-size: 1rem;
   font-weight: 900;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
-}
-
-.promo-copy {
-  flex: 1 1 260px;
-  font-size: 0.98rem;
-  line-height: 1.45;
-  color: var(--muted);
-  font-weight: 600;
-}
-
-.promo-copy strong {
   color: var(--ink);
-  font-weight: 800;
 }
 
-.promo-cta {
-  display: inline-flex;
-  align-items: center;
-  padding: 9px 16px;
-  border-radius: 12px;
-  background: var(--accent);
-  color: #ffffff;
-  font-size: 0.95rem;
-  font-weight: 900;
-  box-shadow: 0 3px 0 var(--accent-dark);
-  white-space: nowrap;
+.promo-text span {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--muted);
 }
 
 .footer a {
