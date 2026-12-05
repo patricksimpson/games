@@ -27,7 +27,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site
-          cp -R index.html styles.css games.json icon.svg manifest.webmanifest CNAME logos _site/
+          cp -R index.html styles.css games.json icon.svg manifest.webmanifest CNAME promo.js logos _site/
           touch _site/.nojekyll
 
           jq -c '.[] | select(.repo != null and .externalUrl == null)' games.json | while read -r game; do
