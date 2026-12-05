@@ -1,0 +1,10 @@
+# OS & build artifacts
+.DS_Store
+dist/
+node_modules/
+
+# Local game repositories (each game is its own git repo)
+blackblade/
+mastermind/
+tanks/
+trios/

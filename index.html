@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games — games.izerop.com</title>
+  <meta name="description" content="Simple, fun browser games you can play right away. No logins, no downloads.">
+  <meta name="theme-color" content="#1e293b">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        games.izerop.com
+      </div>
+      <h1>Pick a Game &amp; Play!</h1>
+      <p>Simple browser games built for quick fun. Tap any game below to start playing right away.</p>
+    </header>
+
+    <main id="games-grid" class="games-grid" aria-label="Available games">
+      <!-- Static fallback cards (also enhanced/synced from games.json when served over HTTP) -->
+      <a class="game-card game-card--mastermind" href="./mastermind/">
+        <div class="card-art card-art--mastermind" aria-hidden="true">
+          <svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+            <rect x="44" y="34" width="232" height="102" rx="18" fill="#0f172a" stroke="#475569" stroke-width="3"/>
+            <circle cx="92" cy="85" r="20" fill="#ef4444" stroke="#fecaca" stroke-width="3"/>
+            <circle cx="144" cy="85" r="20" fill="#facc15" stroke="#fef08a" stroke-width="3"/>
+            <circle cx="196" cy="85" r="20" fill="#38bdf8" stroke="#bae6fd" stroke-width="3"/>
+            <circle cx="248" cy="85" r="20" fill="#22c55e" stroke="#bbf7d0" stroke-width="3"/>
+            <circle cx="62" cy="60" r="5" fill="#f8fafc"/>
+            <circle cx="62" cy="76" r="5" fill="#ef4444"/>
+            <circle cx="62" cy="94" r="5" fill="#ef4444"/>
+            <circle cx="62" cy="110" r="5" fill="#475569"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="pill pill--category">Code Breaker</span>
+            <span class="pill">1 Player</span>
+          </div>
+          <h2 class="card-title">Mastermind</h2>
+          <p class="card-tagline">Crack the secret 4-color code using clues from each guess.</p>
+          <span class="play-btn">Play Mastermind &rarr;</span>
+        </div>
+      </a>
+
+      <a class="game-card game-card--trios" href="./trios/">
+        <div class="card-art card-art--trios" aria-hidden="true">
+          <svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(86 30) rotate(-12 36 52)">
+              <rect width="74" height="104" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+              <text x="12" y="28" font-size="22" font-weight="900" fill="#dc2626" font-family="Nunito, sans-serif">7</text>
+              <text x="37" y="68" text-anchor="middle" font-size="34" fill="#dc2626">&hearts;</text>
+            </g>
+            <g transform="translate(123 22)">
+              <rect width="74" height="104" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+              <text x="12" y="28" font-size="22" font-weight="900" fill="#0f172a" font-family="Nunito, sans-serif">7</text>
+              <text x="37" y="68" text-anchor="middle" font-size="34" fill="#0f172a">&spades;</text>
+            </g>
+            <g transform="translate(160 32) rotate(12 36 52)">
+              <rect width="74" height="104" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+              <text x="12" y="28" font-size="22" font-weight="900" fill="#dc2626" font-family="Nunito, sans-serif">7</text>
+              <text x="37" y="68" text-anchor="middle" font-size="34" fill="#dc2626">&diams;</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="pill pill--category">Card Game</span>
+            <span class="pill">2–3 Players</span>
+          </div>
+          <h2 class="card-title">Trios</h2>
+          <p class="card-tagline">Win battle cards, collect pairs, and score three of a kind to win.</p>
+          <span class="play-btn">Play Trios &rarr;</span>
+        </div>
+      </a>
+    </main>
+
+    <footer class="footer">
+      <span>No accounts, no ads — just play.</span>
+      <a href="https://github.com/patricksimpson/games" target="_blank" rel="noopener">Source on GitHub</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const ART = {
+        mastermind: `
+          <svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+            <rect x="44" y="34" width="232" height="102" rx="18" fill="#0f172a" stroke="#475569" stroke-width="3"/>
+            <circle cx="92" cy="85" r="20" fill="#ef4444" stroke="#fecaca" stroke-width="3"/>
+            <circle cx="144" cy="85" r="20" fill="#facc15" stroke="#fef08a" stroke-width="3"/>
+            <circle cx="196" cy="85" r="20" fill="#38bdf8" stroke="#bae6fd" stroke-width="3"/>
+            <circle cx="248" cy="85" r="20" fill="#22c55e" stroke="#bbf7d0" stroke-width="3"/>
+            <circle cx="62" cy="60" r="5" fill="#f8fafc"/>
+            <circle cx="62" cy="76" r="5" fill="#ef4444"/>
+            <circle cx="62" cy="94" r="5" fill="#ef4444"/>
+            <circle cx="62" cy="110" r="5" fill="#475569"/>
+          </svg>`,
+        trios: `
+          <svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(86 30) rotate(-12 36 52)">
+              <rect width="74" height="104" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+              <text x="12" y="28" font-size="22" font-weight="900" fill="#dc2626" font-family="Nunito, sans-serif">7</text>
+              <text x="37" y="68" text-anchor="middle" font-size="34" fill="#dc2626">&hearts;</text>
+            </g>
+            <g transform="translate(123 22)">
+              <rect width="74" height="104" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+              <text x="12" y="28" font-size="22" font-weight="900" fill="#0f172a" font-family="Nunito, sans-serif">7</text>
+              <text x="37" y="68" text-anchor="middle" font-size="34" fill="#0f172a">&spades;</text>
+            </g>
+            <g transform="translate(160 32) rotate(12 36 52)">
+              <rect width="74" height="104" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+              <text x="12" y="28" font-size="22" font-weight="900" fill="#dc2626" font-family="Nunito, sans-serif">7</text>
+              <text x="37" y="68" text-anchor="middle" font-size="34" fill="#dc2626">&diams;</text>
+            </g>
+          </svg>`,
+        default: `
+          <svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+            <rect x="76" y="42" width="168" height="86" rx="40" fill="#0f172a" stroke="#7dd3fc" stroke-width="3"/>
+            <rect x="108" y="78" width="32" height="14" rx="5" fill="#f8fafc"/>
+            <rect x="117" y="69" width="14" height="32" rx="5" fill="#f8fafc"/>
+            <circle cx="192" cy="76" r="9" fill="#fde047"/>
+            <circle cx="212" cy="92" r="9" fill="#fb7185"/>
+          </svg>`
+      };
+
+      function esc(str) {
+        return String(str).replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+
+      fetch("games.json")
+        .then(function (r) {
+          if (!r.ok) throw new Error("Failed to load games.json");
+          return r.json();
+        })
+        .then(function (games) {
+          if (!Array.isArray(games) || games.length === 0) return;
+          var grid = document.getElementById("games-grid");
+          grid.innerHTML = games.map(function (g) {
+            var theme = ART[g.theme] ? g.theme : "default";
+            var href = g.externalUrl ? g.externalUrl : "./" + encodeURIComponent(g.slug) + "/";
+            var extraAttrs = g.externalUrl ? ' target="_blank" rel="noopener"' : "";
+            var pills = [];
+            if (g.category) pills.push('<span class="pill pill--category">' + esc(g.category) + "</span>");
+            if (g.players) pills.push('<span class="pill">' + esc(g.players) + "</span>");
+            return (
+              '<a class="game-card game-card--' + esc(theme) + '" href="' + esc(href) + '"' + extraAttrs + ">" +
+                '<div class="card-art card-art--' + esc(theme) + '" aria-hidden="true">' + ART[theme] + "</div>" +
+                '<div class="card-body">' +
+                  '<div class="card-meta">' + pills.join("") + "</div>" +
+                  '<h2 class="card-title">' + esc(g.title) + "</h2>" +
+                  '<p class="card-tagline">' + esc(g.tagline || "") + "</p>" +
+                  '<span class="play-btn">Play ' + esc(g.title) + " &rarr;</span>" +
+                "</div>" +
+              "</a>"
+            );
+          }).join("");
+        })
+        .catch(function () {
+          // Keep static fallback cards (e.g., when opened via file://)
+        });
+    })();
+  </script>
+</body>
+</html>

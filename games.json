@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "mastermind",
+    "title": "Mastermind",
+    "tagline": "Crack the secret 4-color code using clues from each guess.",
+    "players": "1 Player",
+    "category": "Code Breaker",
+    "theme": "mastermind",
+    "repo": "patricksimpson/mastermind",
+    "branch": "gh-pages"
+  },
+  {
+    "slug": "trios",
+    "title": "Trios",
+    "tagline": "Win battle cards, collect pairs, and score three of a kind to win.",
+    "players": "2–3 Players",
+    "category": "Card Game",
+    "theme": "trios",
+    "repo": "patricksimpson/trios",
+    "branch": "main"
+  }
+]

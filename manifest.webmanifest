@@ -1,0 +1,17 @@
+{
+  "name": "Izerop Games",
+  "short_name": "Games",
+  "description": "Simple, fun browser games to play right away.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
