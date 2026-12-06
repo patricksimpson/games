@@ -18,5 +18,14 @@
     "theme": "trios",
     "repo": "patricksimpson/trios",
     "branch": "main"
+  },
+  {
+    "slug": "tanks",
+    "title": "Tank Warfare",
+    "tagline": "1–5 player co-op armored warfare with M1A2 Abrams, M2A3 Bradleys, destructible cover & JEV tactical AI.",
+    "players": "1–5 Co-Op",
+    "category": "Armored Combat",
+    "theme": "tanks",
+    "externalUrl": "https://tanks.izerop.com/"
   }
 ]
